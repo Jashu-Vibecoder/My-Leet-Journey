@@ -5,19 +5,17 @@ class Solution {
 
         char[] arr = s.toCharArray();
        while(i<j){
-            if( !Character.isLetter(s.charAt(j))){
-                j--;
-                continue;
-                
-            }else if(!Character.isLetter(s.charAt(i))){
-                i++;
-            }else{
-           
-                char temp = arr[i];
+            if( Character.isLetter(s.charAt(i)) && Character.isLetter(s.charAt(j))){
+                 char temp = arr[i];
                 arr[i] = arr[j];
                 arr[j] = temp;
 
                 i++;
+                j--;
+                
+            }else if(!Character.isLetter(s.charAt(i))){
+                i++;
+            }else if(!Character.isLetter(s.charAt(j))){
                 j--;
             }    
             
