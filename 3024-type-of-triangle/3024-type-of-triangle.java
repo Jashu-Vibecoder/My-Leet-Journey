@@ -1,14 +1,23 @@
-import java.util.*;
-
 class Solution {
     public String triangleType(int[] nums) {
-        Arrays.sort(nums);
-        Set<Integer> set = new HashSet<>();
-        for (int num : nums) set.add(num);
-
-        if (nums[0] + nums[1] <= nums[2]) return "none";
-        if (set.size() == 1) return "equilateral";
-        if (set.size() == 2) return "isosceles";
+        int a=nums[0];
+        int b=nums[1];
+        int c=nums[2];
+        //checking for a valid traingle
+        if(a+b<=c || b+c<=a || a+c<=b)
+        {
+            return "none";
+        }
+        //checking for equilateral
+        if(a==b && b==c)
+        {
+            return "equilateral";
+        }
+        //check for isosceles
+        if( a==b || b==c || c==a)
+        {
+            return "isosceles";
+        }
         return "scalene";
     }
 }
