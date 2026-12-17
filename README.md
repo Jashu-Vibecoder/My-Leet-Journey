@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1486-xor-operation-in-an-array) |
 | [2032-two-out-of-three](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2032-two-out-of-three) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3370-smallest-number-with-all-set-bits) |
+| [3950-exactly-one-consecutive-set-bits-pair](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3950-exactly-one-consecutive-set-bits-pair) |
 ## String
 |  |
 | ------- |
