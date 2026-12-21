@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2553-separate-the-digits-in-an-array) |
+| [2574-left-and-right-sum-differences](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3024-type-of-triangle) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2256-minimum-average-difference) |
+| [2574-left-and-right-sum-differences](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2574-left-and-right-sum-differences) |
 ## String Matching
 |  |
 | ------- |
