@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2553-separate-the-digits-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2574-left-and-right-sum-differences) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3024-type-of-triangle) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1400-construct-k-palindrome-strings](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1400-construct-k-palindrome-strings) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
