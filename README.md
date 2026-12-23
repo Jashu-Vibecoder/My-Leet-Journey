@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3019-number-of-changing-keys) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3582-generate-tag-for-video-caption](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Simulation
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3360-stone-removal-game) |
+| [3582-generate-tag-for-video-caption](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Enumeration
