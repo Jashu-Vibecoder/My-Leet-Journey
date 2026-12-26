@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Bit Manipulation
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3360-stone-removal-game) |
 | [3582-generate-tag-for-video-caption](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3842-toggle-light-bulbs) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Enumeration
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
