@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3582-generate-tag-for-video-caption](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3794-reverse-string-prefix](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Simulation
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3582-generate-tag-for-video-caption](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3582-generate-tag-for-video-caption) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3921-score-validator) |
 ## Enumeration
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
