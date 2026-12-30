@@ -7,18 +7,15 @@ class Solution {
             map.put(arr[i], map.getOrDefault(arr[i], 0) + 1);
         }
 
-        int count =0;
+    
 
-        for(String s: arr){
-            if(map.get(s)==1){
-                count++;
+        for (String s : arr) {
+            if (map.get(s) == 1) {
+                k--;
+                if (k == 0) {
+                    return s;
+                }
             }
-
-            if(count==k){
-                return s;
-            }
-            
-
         }
     return "";
     }
