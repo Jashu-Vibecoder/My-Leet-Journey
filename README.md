@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0728-self-dividing-numbers) |
+| [0738-monotone-increasing-digits](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0738-monotone-increasing-digits) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1486-xor-operation-in-an-array) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0738-monotone-increasing-digits](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0738-monotone-increasing-digits) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1400-construct-k-palindrome-strings](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1400-construct-k-palindrome-strings) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1561-maximum-number-of-coins-you-can-get) |
