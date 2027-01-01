@@ -445,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0234-palindrome-linked-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/2104-sum-of-subarray-ranges) |
@@ -484,4 +485,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0148-sort-list) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Jashu-Vibecoder/My-Leet-Journey/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
